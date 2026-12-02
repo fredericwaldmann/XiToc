@@ -32,8 +32,9 @@ This in-memory model is reusable for future shape-like text hosts. It does not
 change the PDF payload or claim text persistence across restart.
 
 ## Start simple
-The implementation is one binary crate with flat source modules (no `lib.rs` or
-`domain/` directory). The following tree is an original proposed organization,
+The egui editor is one binary crate with flat source modules (no `lib.rs` or
+`domain/` directory). The [Freya workspace shell](FREYA_WORKSPACE.md) is a
+separate Cargo member. The following tree is an original proposed organization,
 not the current filesystem layout; consult CODEBASE_GUIDE for actual modules:
 
 ```

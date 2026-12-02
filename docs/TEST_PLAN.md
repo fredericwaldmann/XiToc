@@ -2212,3 +2212,7 @@ minimum window width, check Tools overflow plus the persistent left history
 group and right Eraser, Zoom and Menu. On web, check the same tab and toolbar
 interactions with embedded dialogs. Check that the Coordinate System background
 swatch still exposes the existing picker and hex editor.
+
+## Freya migration milestone 1
+
+Run `cargo test -p xitoc-freya` for workspace invariants, persistence recovery, shortcuts, and Explorer listing tests. Follow the [workspace guide](FREYA_WORKSPACE.md) to verify the desktop interactions.

@@ -928,3 +928,7 @@ compositor-backed rounded corners in the restored state. Compact tabs now
 support drag-to-reorder within the session, with truncated titles and an overflow
 menu. The toolbar uses independent left, center and right regions, and the
 native and embedded configuration hosts share control styling.
+
+## Freya migration milestone 1
+
+Added the separate [Freya workspace shell](FREYA_WORKSPACE.md) with an Explorer, docked tab groups, independent Skia placeholder cameras and persisted session preferences.

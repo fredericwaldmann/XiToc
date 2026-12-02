@@ -133,3 +133,13 @@ M1.11 actual Firefox grouping/locking/child-text observations are indexed in
 
 M1.12 actual Firefox snapping, equal spacing, alignment, distribution, hidden grid
 and connected-group zoom observations: [snapping/README.md](snapping/README.md).
+
+## Freya workspace shell
+
+Linux captures of the separate Freya executable using the demo documents.
+
+- [Default layout in dark appearance](freya-workspace/default-dark.png)
+- [Explorer collapsed](freya-workspace/explorer-collapsed.png)
+- [Side-by-side editor groups](freya-workspace/side-by-side.png)
+- [Nested editor groups](freya-workspace/nested.png)
+- [Light appearance](freya-workspace/light.png)
