@@ -39,3 +39,8 @@ tempfile = "3"
 # eframe disables winit's defaults; opt back into its Adwaita Wayland client
 # decorations while retaining the X11/Wayland backends selected above.
 winit = { version = "=0.30.13", default-features = false, features = ["wayland-csd-adwaita"] }
+
+[workspace]
+members = ["freya-shell"]
+default-members = ["."]
+resolver = "3"

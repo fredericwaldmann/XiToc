@@ -1147,3 +1147,7 @@ live tiles and the bounded complete mesh for compact completed strokes.
 `ink_mesh.rs` unions marker sections per stroke. `ink_tiles.rs` trims
 unreferenced vertices after clipping. The release profiling fixture is in
 `src/highlighter_benchmark.rs`.
+
+## Freya migration milestone 1
+
+The separate Freya workspace shell and its desktop launch instructions are described in [Freya workspace](FREYA_WORKSPACE.md).

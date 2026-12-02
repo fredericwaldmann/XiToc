@@ -838,3 +838,7 @@ Configuration windows share 24-point control height, field and button rounding,
 and theme colors, while retaining their individual dimensions and controls.
 Desktop dialogs retain system decorations. The Coordinate System Frame section
 opens its optional background-color editor from a compact swatch.
+
+## Freya workspace preview
+
+The [Freya shell](FREYA_WORKSPACE.md) has a compact application toolbar with a rightmost command menu. The Freya theme uses the light and dark palette above and maps it to Freya’s native component theme. Shell dimensions are defined in `freya-shell/src/theme.rs`. The placeholder canvas uses a fixed document palette.

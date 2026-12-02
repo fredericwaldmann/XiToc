@@ -901,3 +901,7 @@ markers arriving without live tiles can retain one complete union mesh.
 This avoids moving a tile grid across a small fixed stroke and avoids copying
 vertices discarded during tile clipping. Keep independent ordered alpha layers
 and the tiled fallback for long or in-progress geometry.
+
+## Freya preview shell
+
+The [Freya workspace](FREYA_WORKSPACE.md) uses a separate Cargo member. It composes a Freya DockingArea per group with Freya ResizableContainer splits because Freya 0.5.4 does not expose the all-in-one DockingArea splitter state. This keeps persisted tree state in XiToc and leaves PDF storage and the default editor independent.

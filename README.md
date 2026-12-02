@@ -418,3 +418,7 @@ background. See [Code Listings](docs/CODE_LISTINGS.md).
 Use **Insert → Coordinate System** for number lines, Cartesian plots and
 positive-octant wireframes. Double-click to edit axes, functions and style.
 See [Scientific Coordinate Systems](docs/SCIENTIFIC_COORDINATES.md).
+
+## Freya desktop workspace preview
+
+Run the separate shell with `cargo run -p xitoc-freya --release`. See the [workspace guide](docs/FREYA_WORKSPACE.md) for shortcuts, docking, and persistence.

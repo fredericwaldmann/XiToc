@@ -395,3 +395,7 @@ viewports with no visible ink.
 
 - Desktop window refinement (#74) covers Linux client-side frame styling,
   tab reordering and overflow, three-zone toolbar layout, and shared dialog styling.
+
+## Freya migration milestone 1
+
+Track the separate desktop shell, docking, and workspace persistence in [#79](https://github.com/fredericwaldmann/XiToc/issues/79). See the [workspace guide](FREYA_WORKSPACE.md) for the implementation scope and proposed read-only integration milestone.
